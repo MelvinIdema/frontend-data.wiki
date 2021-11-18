@@ -35,3 +35,4 @@ I haven't found the time to actually implement this. But by using the `.transiti
 ## The dataviz part
 This is the real meat of D3 and the really interesting ones as well. This is everything that can decorate or draw your data. In this project I make use of the arcGenerator to create a really cool looking pie chart. By combining the arcGenerator with the `pie()` data transformation method I created nice looking pie charts of different ingredients in the beers:
 
+![](https://github.com/MelvinIdema/frontend-data/blob/development/assets/charts.png)
