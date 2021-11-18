@@ -17,7 +17,7 @@ The data is coming from an external API, PunkAPI to be exact. PunkAPI has an eno
 More info about this API is found under the [📞 API](📞-API) chapter. 
 
 # 🛠 D3 Data Transformation and Visualization
-Because this is an iteration on the previous project called Functional Programming. I'm using the same functional functions to deal with the data from the API. However, because I'm using the arcGenerator from D3 there are also a few new functions added. For more information about these new functions I recommend reading the [📊 Applied D3][📊-applied-d3] chapter in this Wiki.
+Because this is an iteration on the previous project called Functional Programming. I'm using the same functional functions to deal with the data from the API. However, because I'm using the arcGenerator from D3 there are also a few new functions added. For more information about these new functions I recommend reading the [📊 Applied D3](📊-applied-d3) chapter in this Wiki.
 
 # 📃 Logbook
 Last but not least: The logbook, in which I tried to write about each day. However, because my learning process can be chaotic without a certain structure I had great difficulties keeping up with the logbook. So it's just in this wiki because it has to. 😅
