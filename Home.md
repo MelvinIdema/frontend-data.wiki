@@ -6,10 +6,10 @@ This project is meant for the _frontend data_ course in the Tech Track of Inform
 ![](https://github.com/MelvinIdema/frontend-data/blob/development/assets/screenshot.png)
 
 # Table of Contents
-1. [😵‍💫 What kind of project is this?](#what-kind-of-project-is-this)
-2. [🍺 A random beer and its data](#a-random-beer-and-its-data)
-3. [🛠 Transforming the data](#transforming-the-data)
-5. [📃 Logbook](#Logbook)
+1. [😵‍💫 What kind of project is this?](#-what-kind-of-project-is-this)
+2. [🍺 A random beer and its data](#-a-random-beer-and-its-data)
+3. [🛠 Transforming the data](##-d3-data-transformation-and-visualization)
+5. [📃 Logbook](#-logbook)
 
 # 🍺 A random beer and its data
 The data is coming from an external API, PunkAPI to be exact. PunkAPI has an enormous list of speciality beers and is capable of serving them in many different ways. I encourage you to read [their documentation](https://punkapi.com/documentation/v2) to get more information about this API.
